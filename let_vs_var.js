@@ -40,7 +40,7 @@ console.log("Outside the loop: ", i); // Uncaught ReferenceError: i is not defin
 // also means outside of scope
 //in javascript, a block is delimited by a pair of curly braces {}
 
-/*scope*/
+/*scope
 if(condition){
     //inside a block or scope
 }
@@ -49,7 +49,7 @@ for(...){
     //inside a block or scope 
 }
 //outside a block or scope
-/*scope*/
+*/
 
 /*--------------Global properties-------------*/
 //var variable are added to the global object as properties
